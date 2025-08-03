@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Property Rental System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Login Form -->
+    <div id="loginContainer" class="auth-container">
+        <form id="loginForm" class="auth-form">
+            <h2>Login</h2>
+            <div id="loginAlert"></div>
+            <div class="form-group">
+                <label for="loginEmail">Email</label>
+                <input type="email" id="loginEmail" required>
+            </div>
+            <div class="form-group">
+                <label for="loginPassword">Password</label>
+                <div class="password-container">
+                    <input type="password" id="loginPassword" required>
+                    <button type="button" class="password-toggle" onclick="togglePassword('loginPassword', this)">👁️</button>
+                </div>
+            </div>
+            <button type="submit" class="btn">Login</button>
+            <button type="button" class="link-button" onclick="showRegister()">Don't have an account? Register</button>
+        </form>
+    </div>
+
+    <!-- Register Form -->
+    <div id="registerContainer" class="auth-container hidden">
+        <form id="registerForm" class="auth-form">
+            <h2>Register</h2>
+            <div id="registerAlert"></div>
+            <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" required>
+            </div>
+            <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" required>
+            </div>
+            <div class="form-group">
+                <label for="registerEmail">Email</label>
+                <input type="email" id="registerEmail" required>
+            </div>
+            <div class="form-group">
+                <label for="registerPassword">Password</label>
+                <div class="password-container">
+                    <input type="password" id="registerPassword" required>
+                    <button type="button" class="password-toggle" onclick="togglePassword('registerPassword', this)">👁️</button>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="role">Role</label>
+                <select id="role" required>
+                    <option value="">Select Role</option>
+                    <option value="renter">Renter</option>
+                    <option value="owner">Owner</option>
+                </select>
+            </div>
+            <button type="submit" class="btn">Register</button>
+            <button type="button" class="link-button" onclick="showLogin()">Already have an account? Login</button>
+        </form>
+    </div>
+
+    <!-- Main Application -->
+    <div id="appContainer" class="app-container">
+        <header class="header">
+    <div class="header-content">
+        <div class="logo">Property Rent</div>
+        <div class="search-container">
+            <button id="searchToggle" class="search-toggle">🔍</button>
+            <input type="text" id="searchInput" class="search-input" placeholder="Search properties by title, location, or description..." oninput="searchProperties()">
+        </div>
+        <div class="user-actions">
+            <span id="userGreeting"></span>
+            <button id="menuToggle" class="menu-toggle">☰</button>
+        </div>
+    </div>
+        </header>
+
+        <!-- Sidebar -->
+        <div id="sidebarOverlay" class="sidebar-overlay"></div>
+        <nav id="sidebar" class="sidebar">
+            <h3>Dashboard</h3>
+            <ul class="sidebar-menu">
+    <li><button onclick="showHome()">🏠 Home</button></li>
+    <li><button onclick="showProfile()">👤 My Profile</button></li>
+    <li><button onclick="showMyProperties()">🏘️ My Properties</button></li>
+    <li><button onclick="showMyBookings()">📅 My Bookings</button></li>
+    <li><button onclick="contactUs()">📞 Contact Us</button></li>
+    <li class="logout-btn"><button onclick="logout()">🚪 Logout</button></li>
+</ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Home Page -->
+            <div id="homePage">
+                <div class="filters">
+                    <h3>Filter Properties</h3>
+                    <div class="filter-row">
+                        <div class="filter-group">
+                            <label for="minPrice">Min Price per Night</label>
+                            <input type="number" id="minPrice" placeholder="0" oninput="applyFilters()">
+                        </div>
+                        <div class="filter-group">
+                            <label for="maxPrice">Max Price per Night</label>
+                            <input type="number" id="maxPrice" placeholder="1000" oninput="applyFilters()">
+                        </div>
+                        <div class="filter-group">
+                            <button id="applyFilters" class="btn" onclick="applyFilters()">Apply Filters</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="propertiesGrid" class="properties-grid">
+                    <div class="loading">Loading properties...</div>
+                </div>
+            </div>
+
+            <!-- My Properties Page -->
+            <div id="myPropertiesPage" class="hidden">
+                <div class="my-properties-header">
+                    <h2>My Properties</h2>
+                    <button class="add-property-btn" onclick="showAddPropertyForm()">Add New Property</button>
+                </div>
+                <div id="myPropertiesGrid" class="properties-grid">
+                    <div class="loading">Loading your properties...</div>
+                </div>
+            </div>
+
+            <!-- My Bookings Page -->
+            <div id="myBookingsPage" class="hidden">
+                <div class="my-properties-header">
+                    <h2>My Bookings</h2>
+                </div>
+                <div id="myBookingsGrid" class="properties-grid">
+                    <div class="loading">Loading your bookings...</div>
+                </div>
+            </div>
+
+            <!-- Profile Page -->
+           <!-- Profile Page -->
+<div id="profilePage" class="hidden">
+    <div class="profile-card" style="margin: 0 auto;">
+        <div class="profile-header">
+            <div class="profile-avatar">
+                <div class="avatar-circle">
+                    <span id="avatarInitials">DU</span>
+                </div>
+            </div>
+            <div class="profile-info">
+                <h2 id="profileDisplayName">My Profile</h2>
+                <p id="profileRole">Account Settings</p>
+            </div>
+        </div>
+        <form id="profileForm">
+            <div id="profileAlert"></div>
+            <div class="profile-form-group">
+                <label for="profileFirstName">First Name</label>
+                <input type="text" id="profileFirstName">
+            </div>
+            <div class="profile-form-group">
+                <label for="profileLastName">Last Name</label>
+                <input type="text" id="profileLastName">
+            </div>
+            <div class="profile-form-group">
+                <label for="profileEmail">Email Address</label>
+                <input type="email" id="profileEmail" readonly>
+            </div>
+            <div class="profile-form-group">
+                <label for="newPassword">New Password (leave blank to keep current)</label>
+                <div class="password-container">
+                    <input type="password" id="newPassword">
+                    <button type="button" class="password-toggle" onclick="togglePassword('newPassword', this)">👁️</button>
+                </div>
+            </div>
+            <div class="profile-actions">
+                <button type="submit" class="btn btn-primary">
+                    <span>💾</span> Update Profile
+                </button>
+                <button type="button" class="btn btn-secondary" onclick="resetProfileForm()">
+                    <span>🔄</span> Reset Changes
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+        </main>
+    </div>
+
+    <!-- Property Detail Modal -->
+    <div id="propertyModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalPropertyTitle">Property Details</h2>
+                <button id="modalClose" class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div id="modalPropertyImage" class="property-image">No Image Available</div>
+                <div id="modalPropertyInfo">
+                    <div id="modalPropertyDetails"></div>
+                    
+                    <!-- Booking Form -->
+                    <div class="booking-form">
+                        <h3>Book This Property</h3>
+                        <div id="bookingAlert"></div>
+                        <form id="bookingForm">
+                            <div class="booking-dates">
+                                <div class="form-group">
+                                    <label for="startDate">Start Date</label>
+                                    <input type="date" id="startDate" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="endDate">End Date</label>
+                                    <input type="date" id="endDate" required>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn">Book Now</button>
+                        </form>
+                    </div>
+
+                    <!-- Reviews Section -->
+                    <div class="reviews-section">
+                        <h3>Reviews</h3>
+                        <div id="reviewsList"></div>
+                        
+                        <!-- Add Review Form -->
+                        <div class="add-review-form">
+                            <h4>Add Your Review</h4>
+                            <form id="reviewForm">
+                                <div id="reviewAlert"></div>
+                                <div class="form-group">
+                                    <label for="rating">Rating</label>
+                                    <select id="rating" required>
+                                        <option value="">Select Rating</option>
+                                        <option value="1">1 Star</option>
+                                        <option value="2">2 Stars</option>
+                                        <option value="3">3 Stars</option>
+                                        <option value="4">4 Stars</option>
+                                        <option value="5">5 Stars</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="comment">Comment</label>
+                                    <textarea id="comment" rows="4" required></textarea>
+                                </div>
+                                <button type="submit" class="btn">Submit Review</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add Property Modal -->
+    <div id="addPropertyModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Add New Property</h2>
+                <button id="addPropertyClose" class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="addPropertyForm">
+                    <div id="addPropertyAlert"></div>
+                    <div class="form-group">
+                        <label for="propertyTitle">Title</label>
+                        <input type="text" id="propertyTitle" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="propertyDescription">Description</label>
+                        <textarea id="propertyDescription" rows="4" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="propertyLocation">Location</label>
+                        <input type="text" id="propertyLocation" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="propertyPrice">Price per Night</label>
+                        <input type="number" id="propertyPrice" step="0.01" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="propertyImage">Property Image</label>
+                        <input type="file" id="propertyImage" accept="image/*" required>
+                    </div>
+                    <button type="submit" class="btn">Add Property</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

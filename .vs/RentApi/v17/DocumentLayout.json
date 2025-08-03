@@ -1,0 +1,561 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ka\\source\\repos\\RentApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\models\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\models\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\models\\property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\models\\property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\migrations\\20250714162739_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\migrations\\20250714162739_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\migrations\\20250715214703_refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\migrations\\20250715214703_refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\migrations\\20250717154429_datetimereview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\migrations\\20250717154429_datetimereview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\helpers\\roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\helpers\\roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\helpers\\tokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\helpers\\tokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\helpers\\attachments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\helpers\\attachments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\helpers\\jwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\helpers\\jwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\dtos\\userupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\dtos\\userupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\dtos\\reviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\dtos\\reviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\dtos\\reviewdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\dtos\\reviewdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\dtos\\propertydtoupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\dtos\\propertydtoupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\dtos\\propertydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\dtos\\propertydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\dtos\\propertydetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\dtos\\propertydetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\dtos\\bookingdtoupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\dtos\\bookingdtoupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\dtos\\bookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\dtos\\bookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\dtos\\bookingdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\dtos\\bookingdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\controllers\\reviewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\controllers\\reviewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\controllers\\propertycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\controllers\\propertycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|c:\\users\\ka\\source\\repos\\rentapi\\rentapi\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC49E980-5BFF-4BD3-A6E2-B3BF0FB41D3F}|RentApi\\RentApi.csproj|solutionrelative:rentapi\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 30,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\appsettings.json",
+              "RelativeDocumentMoniker": "RentApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\appsettings.json",
+              "RelativeToolTip": "RentApi\\appsettings.json",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-03T07:47:59.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Models\\User.cs",
+              "RelativeDocumentMoniker": "RentApi\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Models\\User.cs",
+              "RelativeToolTip": "RentApi\\Models\\User.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA5wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:47:55.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "RentApi\\Models\\Review.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Models\\Review.cs",
+              "RelativeToolTip": "RentApi\\Models\\Review.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:47:53.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RefreshToken.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Models\\RefreshToken.cs",
+              "RelativeDocumentMoniker": "RentApi\\Models\\RefreshToken.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Models\\RefreshToken.cs",
+              "RelativeToolTip": "RentApi\\Models\\RefreshToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:47:51.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Property.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Models\\Property.cs",
+              "RelativeDocumentMoniker": "RentApi\\Models\\Property.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Models\\Property.cs",
+              "RelativeToolTip": "RentApi\\Models\\Property.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:47:48.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20250714162739_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Migrations\\20250714162739_InitialCreate.cs",
+              "RelativeDocumentMoniker": "RentApi\\Migrations\\20250714162739_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Migrations\\20250714162739_InitialCreate.cs",
+              "RelativeToolTip": "RentApi\\Migrations\\20250714162739_InitialCreate.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:47:34.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20250715214703_RefreshToken.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Migrations\\20250715214703_RefreshToken.cs",
+              "RelativeDocumentMoniker": "RentApi\\Migrations\\20250715214703_RefreshToken.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Migrations\\20250715214703_RefreshToken.cs",
+              "RelativeToolTip": "RentApi\\Migrations\\20250715214703_RefreshToken.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:47:31.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20250717154429_dateTimeReview.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Migrations\\20250717154429_dateTimeReview.cs",
+              "RelativeDocumentMoniker": "RentApi\\Migrations\\20250717154429_dateTimeReview.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Migrations\\20250717154429_dateTimeReview.cs",
+              "RelativeToolTip": "RentApi\\Migrations\\20250717154429_dateTimeReview.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:47:27.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "RentApi\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "RentApi\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:47:23.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Roles.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Helpers\\Roles.cs",
+              "RelativeDocumentMoniker": "RentApi\\Helpers\\Roles.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Helpers\\Roles.cs",
+              "RelativeToolTip": "RentApi\\Helpers\\Roles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:47:18.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TokenGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Helpers\\TokenGenerator.cs",
+              "RelativeDocumentMoniker": "RentApi\\Helpers\\TokenGenerator.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Helpers\\TokenGenerator.cs",
+              "RelativeToolTip": "RentApi\\Helpers\\TokenGenerator.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:47:15.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Attachments.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Helpers\\Attachments.cs",
+              "RelativeDocumentMoniker": "RentApi\\Helpers\\Attachments.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Helpers\\Attachments.cs",
+              "RelativeToolTip": "RentApi\\Helpers\\Attachments.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:47:13.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "JWT.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Helpers\\JWT.cs",
+              "RelativeDocumentMoniker": "RentApi\\Helpers\\JWT.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Helpers\\JWT.cs",
+              "RelativeToolTip": "RentApi\\Helpers\\JWT.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:47:12.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Dtos\\UserUpdateDto.cs",
+              "RelativeDocumentMoniker": "RentApi\\Dtos\\UserUpdateDto.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Dtos\\UserUpdateDto.cs",
+              "RelativeToolTip": "RentApi\\Dtos\\UserUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:47:10.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ReviewDto.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Dtos\\ReviewDto.cs",
+              "RelativeDocumentMoniker": "RentApi\\Dtos\\ReviewDto.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Dtos\\ReviewDto.cs",
+              "RelativeToolTip": "RentApi\\Dtos\\ReviewDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:47:09.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ReviewDetailsDto.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Dtos\\ReviewDetailsDto.cs",
+              "RelativeDocumentMoniker": "RentApi\\Dtos\\ReviewDetailsDto.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Dtos\\ReviewDetailsDto.cs",
+              "RelativeToolTip": "RentApi\\Dtos\\ReviewDetailsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:47:08.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Dtos\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "RentApi\\Dtos\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Dtos\\RegisterDto.cs",
+              "RelativeToolTip": "RentApi\\Dtos\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:47:01.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PropertyDto.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Dtos\\PropertyDto.cs",
+              "RelativeDocumentMoniker": "RentApi\\Dtos\\PropertyDto.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Dtos\\PropertyDto.cs",
+              "RelativeToolTip": "RentApi\\Dtos\\PropertyDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:46:59.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PropertyDetailsDto.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Dtos\\PropertyDetailsDto.cs",
+              "RelativeDocumentMoniker": "RentApi\\Dtos\\PropertyDetailsDto.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Dtos\\PropertyDetailsDto.cs",
+              "RelativeToolTip": "RentApi\\Dtos\\PropertyDetailsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:46:58.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Dtos\\LoginDto.cs",
+              "RelativeDocumentMoniker": "RentApi\\Dtos\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Dtos\\LoginDto.cs",
+              "RelativeToolTip": "RentApi\\Dtos\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:46:57.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BookingDtoUpdate.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Dtos\\BookingDtoUpdate.cs",
+              "RelativeDocumentMoniker": "RentApi\\Dtos\\BookingDtoUpdate.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Dtos\\BookingDtoUpdate.cs",
+              "RelativeToolTip": "RentApi\\Dtos\\BookingDtoUpdate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:46:57.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BookingDto.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Dtos\\BookingDto.cs",
+              "RelativeDocumentMoniker": "RentApi\\Dtos\\BookingDto.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Dtos\\BookingDto.cs",
+              "RelativeToolTip": "RentApi\\Dtos\\BookingDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:46:55.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "BookingDetailsDto.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Dtos\\BookingDetailsDto.cs",
+              "RelativeDocumentMoniker": "RentApi\\Dtos\\BookingDetailsDto.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Dtos\\BookingDetailsDto.cs",
+              "RelativeToolTip": "RentApi\\Dtos\\BookingDetailsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:46:54.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "RentApi\\Models\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "RentApi\\Models\\ApplicationDbContext.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwCsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T00:14:35.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "RentApi\\Models\\Booking.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Models\\Booking.cs",
+              "RelativeToolTip": "RentApi\\Models\\Booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T00:13:30.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PropertyDtoUpdate.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Dtos\\PropertyDtoUpdate.cs",
+              "RelativeDocumentMoniker": "RentApi\\Dtos\\PropertyDtoUpdate.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Dtos\\PropertyDtoUpdate.cs",
+              "RelativeToolTip": "RentApi\\Dtos\\PropertyDtoUpdate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T04:41:47.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ReviewController.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Controllers\\ReviewController.cs",
+              "RelativeDocumentMoniker": "RentApi\\Controllers\\ReviewController.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Controllers\\ReviewController.cs",
+              "RelativeToolTip": "RentApi\\Controllers\\ReviewController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T04:06:48.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "BookingController.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Controllers\\BookingController.cs",
+              "RelativeDocumentMoniker": "RentApi\\Controllers\\BookingController.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Controllers\\BookingController.cs",
+              "RelativeToolTip": "RentApi\\Controllers\\BookingController.cs",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAwwGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T04:03:33.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PropertyController.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Controllers\\PropertyController.cs",
+              "RelativeDocumentMoniker": "RentApi\\Controllers\\PropertyController.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Controllers\\PropertyController.cs",
+              "RelativeToolTip": "RentApi\\Controllers\\PropertyController.cs",
+              "ViewState": "AgIAAPEAAAAAAAAAAAAcwKMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T03:06:38.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Program.cs",
+              "RelativeDocumentMoniker": "RentApi\\Program.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Program.cs",
+              "RelativeToolTip": "RentApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T02:55:41.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "RentApi\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\ka\\source\\repos\\RentApi\\RentApi\\Controllers\\UserController.cs",
+              "RelativeToolTip": "RentApi\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T02:51:50.427Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
